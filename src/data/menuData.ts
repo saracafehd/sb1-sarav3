@@ -1082,20 +1082,20 @@ export const menuData: MenuSection[] = [
         volume: '200 ml', 
         alcohol: '7.0%',
         description: { ro: 'pahar (sec, demi-sec, demi-dulce)', en: 'glass (dry, semi-dry, semi-sweet)' },
-        price: '8,90 lei',
+        price: '10,90 lei',
         image: '/images/vinuri-sampanie/rosu-alb-roze.jpg'
       },
       { 
         name: { ro: 'Vin fiert', en: 'Mulled Wine' }, 
         volume: '200 ml', 
-        price: '8,90 lei',
+        price: '10,90 lei',
         image: '/images/vinuri-sampanie/vin-fiert.jpg',
         tags: ['seasonal'] 
       },
       { 
         name: { ro: 'Castel Huniade', en: 'Castel Huniade' }, 
         volume: '187 ml', 
-        price: '12,00 lei',
+        price: '14,00 lei',
         image: '/images/vinuri-sampanie/castel-huniade.jpg'
       },
       { 
