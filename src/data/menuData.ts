@@ -614,11 +614,25 @@ export const menuData: MenuSection[] = [
         image: '/images/bauturi-alcoolice/vechia-romagna.jpg'
       },
       { 
+        name: { ro: 'Bumbu Rom', en: 'Bumbu Rom' }, 
+        volume: '50 ml', 
+        alcohol: '40%', 
+        price: '13,40 lei',
+        image: '/images/bauturi-alcoolice/bumbu.png'
+      },
+      { 
         name: { ro: 'Crema Whiskey', en: 'Cream Whiskey' }, 
         volume: '50 ml', 
         alcohol: '17%', 
         price: '9,90 lei',
         image: '/images/bauturi-alcoolice/crema-whiskey.jpg'
+      },
+      { 
+        name: { ro: 'Lichior Kahlua', en: 'Kahlua Liquor' }, 
+        volume: '50 ml', 
+        alcohol: '16%', 
+        price: '9,90 lei',
+        image: '/images/bauturi-alcoolice/kahlua.png'
       },
       { 
         name: { ro: 'Havana Club', en: 'Havana Club' }, 
@@ -1118,6 +1132,14 @@ export const menuData: MenuSection[] = [
         description: { ro: 'sec, demi-sec, demi-dulce', en: 'dry, semi-dry, semi-sweet' },
         price: '59,00 lei',
         image: '/images/vinuri-sampanie/jidvei.jpg',
+        tags: ['recommended'] 
+      },
+      { 
+        name: { ro: 'Murfatlar', en: 'Murfatlar' }, 
+        volume: '750 ml', 
+        description: { ro: 'demi-sec, demi-dulce', en: 'semi-dry, semi-sweet' },
+        price: '59,00 lei',
+        image: '/images/vinuri-sampanie/murfatlar.png',
         tags: ['recommended'] 
       },
       { 
